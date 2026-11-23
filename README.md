@@ -121,3 +121,7 @@ Recursos inspirados nas referências do Google Workspace: estrutura/estatística
 O botão **＋ Inserir**, na barra auxiliar de cada editor, reúne anexos, biblioteca e links. Documentos/notas também inserem conteúdo de DOCX/TXT/Markdown na posição do cursor; imagens e tabelas usam os controles existentes. Cada anexo aceita até 1 MB, com até 20 anexos/vínculos por arquivo e respeito ao limite total do conteúdo. Anexos acompanham o arquivo e o JSON; não são incorporados ao DOCX/XLSX/PPTX. Vínculos da biblioteca não alteram as permissões do original.
 
 O carregamento inicial usa uma biblioteca de metadados, sem baixar todos os documentos. Busca por conteúdo, indicadores e backup completo são consultados quando necessários. O build gera `web/app.bundle.js`; execute-o depois de editar os módulos JavaScript. PostgreSQL reutiliza até quatro conexões por instância, com TLS verificado e transações isoladas. A revisão de desempenho está coberta por `tests/test_library.py`, `tests/browser_library.py` e `tests/postgres_smoke.py`.
+
+## Titularidade e licença
+
+Software proprietário desenvolvido e distribuído por **DRAP INTELIGENCIA DE MERCADO LTDA** (nome fantasia DRAP SOLUCOES PERSONALIZADAS), CNPJ 64.759.314/0001-55, Goiânia/GO. Todos os direitos reservados; uso somente mediante contrato com a DRAP. Veja `LICENSE`.
