@@ -31,5 +31,7 @@
   },
   "devDependencies": {
     "esbuild": "0.25.12"
-  }
+  },
+  "license": "UNLICENSED",
+  "author": "DRAP INTELIGENCIA DE MERCADO LTDA (CNPJ 64.759.314/0001-55)"
 }
